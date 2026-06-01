@@ -18,7 +18,7 @@ List<OnboardingData> onboardingList = [
   ),
   OnboardingData(
     title: "Welcome2",
-    subtitle: "This is page 2",
+    subtitle: "This is not  page 2",
     image: "assets/images/2.png",
   ),
   OnboardingData(
